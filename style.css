@@ -1,0 +1,562 @@
+/* =============== GOOGLE RESET =============== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+    background:linear-gradient(-45deg,#4facfe,#00f2fe,#6a11cb,#2575fc);
+    background-size:400% 400%;
+    animation:bgAnimation 12s ease infinite;
+}
+
+@keyframes bgAnimation{
+
+    0%{
+        background-position:0% 50%;
+    }
+
+    50%{
+        background-position:100% 50%;
+    }
+
+    100%{
+        background-position:0% 50%;
+    }
+
+}
+
+/* =============== MAIN CONTAINER =============== */
+
+.container{
+
+    width:100%;
+    max-width:520px;
+
+    background:rgba(255,255,255,.15);
+
+    backdrop-filter:blur(18px);
+
+    border-radius:25px;
+
+    padding:30px;
+
+    text-align:center;
+
+    box-shadow:0 20px 50px rgba(0,0,0,.25);
+
+}
+
+h1{
+
+    color:#fff;
+
+    font-size:2.5rem;
+
+    font-weight:700;
+
+    margin-bottom:20px;
+
+    letter-spacing:1px;
+
+}
+
+/* =============== TURN BOX =============== */
+
+.turn-box{
+
+    background:rgba(255,255,255,.2);
+
+    padding:12px;
+
+    border-radius:15px;
+
+    margin-bottom:20px;
+
+}
+
+#turn{
+
+    color:white;
+
+    font-size:1.2rem;
+
+    font-weight:600;
+
+}
+
+/* =============== SCORE BOARD =============== */
+
+.score-board{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:15px;
+
+    margin-bottom:25px;
+
+}
+
+.score{
+
+    background:rgba(255,255,255,.2);
+
+    border-radius:15px;
+
+    padding:15px;
+
+    color:white;
+
+    transition:.3s;
+
+}
+
+.score:hover{
+
+    transform:translateY(-5px);
+
+    background:rgba(255,255,255,.3);
+
+}
+
+.score h3{
+
+    font-size:1rem;
+
+    margin-bottom:8px;
+
+}
+
+.score span{
+
+    font-size:1.8rem;
+
+    font-weight:bold;
+
+}
+
+/* =============== GAME BOARD =============== */
+
+.game{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:15px;
+
+}
+
+.box{
+
+    width:100%;
+
+    aspect-ratio:1/1;
+
+    border:none;
+
+    border-radius:18px;
+
+    background:white;
+
+    font-size:3rem;
+
+    font-weight:bold;
+
+    color:#ff006e;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+    box-shadow:0 10px 20px rgba(0,0,0,.2);
+
+}
+
+.box:hover{
+
+    transform:scale(1.05);
+
+    background:#f5f5f5;
+
+}
+
+.box:disabled{
+
+    cursor:not-allowed;
+
+    opacity:.95;
+
+}
+
+/* =============== GOOGLE RESET =============== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+    background:linear-gradient(-45deg,#4facfe,#00f2fe,#6a11cb,#2575fc);
+    background-size:400% 400%;
+    animation:bgAnimation 12s ease infinite;
+}
+
+@keyframes bgAnimation{
+
+    0%{
+        background-position:0% 50%;
+    }
+
+    50%{
+        background-position:100% 50%;
+    }
+
+    100%{
+        background-position:0% 50%;
+    }
+
+}
+
+/* =============== MAIN CONTAINER =============== */
+
+.container{
+
+    width:100%;
+    max-width:520px;
+
+    background:rgba(255,255,255,.15);
+
+    backdrop-filter:blur(18px);
+
+    border-radius:25px;
+
+    padding:30px;
+
+    text-align:center;
+
+    box-shadow:0 20px 50px rgba(0,0,0,.25);
+
+}
+
+h1{
+
+    color:#fff;
+
+    font-size:2.5rem;
+
+    font-weight:700;
+
+    margin-bottom:20px;
+
+    letter-spacing:1px;
+
+}
+
+/* =============== TURN BOX =============== */
+
+.turn-box{
+
+    background:rgba(255,255,255,.2);
+
+    padding:12px;
+
+    border-radius:15px;
+
+    margin-bottom:20px;
+
+}
+
+#turn{
+
+    color:white;
+
+    font-size:1.2rem;
+
+    font-weight:600;
+
+}
+
+/* =============== SCORE BOARD =============== */
+
+.score-board{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:15px;
+
+    margin-bottom:25px;
+
+}
+
+.score{
+
+    background:rgba(255,255,255,.2);
+
+    border-radius:15px;
+
+    padding:15px;
+
+    color:white;
+
+    transition:.3s;
+
+}
+
+.score:hover{
+
+    transform:translateY(-5px);
+
+    background:rgba(255,255,255,.3);
+
+}
+
+.score h3{
+
+    font-size:1rem;
+
+    margin-bottom:8px;
+
+}
+
+.score span{
+
+    font-size:1.8rem;
+
+    font-weight:bold;
+
+}
+
+/* =============== GAME BOARD =============== */
+
+.game{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:15px;
+
+}
+
+.box{
+
+    width:100%;
+
+    aspect-ratio:1/1;
+
+    border:none;
+
+    border-radius:18px;
+
+    background:white;
+
+    font-size:3rem;
+
+    font-weight:bold;
+
+    color:#ff006e;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+    box-shadow:0 10px 20px rgba(0,0,0,.2);
+
+}
+
+.box:hover{
+
+    transform:scale(1.05);
+
+    background:#f5f5f5;
+
+}
+
+.box:disabled{
+
+    cursor:not-allowed;
+
+    opacity:.95;
+
+}
+
+/* ================= BUTTONS ================= */
+
+.btn-group{
+    margin-top:25px;
+}
+
+#reset-btn,
+#new-btn{
+    padding:14px 30px;
+    border:none;
+    border-radius:12px;
+    background:linear-gradient(135deg,#ff4d4d,#ff006e);
+    color:#fff;
+    font-size:1rem;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+    box-shadow:0 8px 20px rgba(0,0,0,.25);
+}
+
+#reset-btn:hover,
+#new-btn:hover{
+    transform:translateY(-4px) scale(1.03);
+    box-shadow:0 15px 30px rgba(0,0,0,.35);
+}
+
+#reset-btn:active,
+#new-btn:active{
+    transform:scale(.95);
+}
+
+/* ================= POPUP ================= */
+
+.popup{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.7);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:1000;
+    padding:20px;
+}
+
+.popup-box{
+    width:100%;
+    max-width:380px;
+    background:#fff;
+    border-radius:20px;
+    padding:35px 25px;
+    text-align:center;
+    animation:popupAnimation .35s ease;
+}
+
+.popup-box h2{
+    font-size:2rem;
+    color:#333;
+    margin-bottom:25px;
+}
+
+.hide{
+    display:none;
+}
+
+@keyframes popupAnimation{
+
+    from{
+        transform:scale(.6);
+        opacity:0;
+    }
+
+    to{
+        transform:scale(1);
+        opacity:1;
+    }
+
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width:768px){
+
+    .container{
+        max-width:430px;
+        padding:22px;
+    }
+
+    h1{
+        font-size:2rem;
+    }
+
+    .score span{
+        font-size:1.5rem;
+    }
+
+    .box{
+        font-size:2.6rem;
+    }
+
+}
+
+@media (max-width:480px){
+
+    body{
+        padding:15px;
+    }
+
+    .container{
+        padding:18px;
+    }
+
+    h1{
+        font-size:1.8rem;
+    }
+
+    #turn{
+        font-size:1rem;
+    }
+
+    .score-board{
+        gap:10px;
+    }
+
+    .score{
+        padding:10px;
+    }
+
+    .score h3{
+        font-size:.85rem;
+    }
+
+    .score span{
+        font-size:1.3rem;
+    }
+
+    .game{
+        gap:10px;
+    }
+
+    .box{
+        font-size:2.2rem;
+        border-radius:14px;
+    }
+
+    #reset-btn,
+    #new-btn{
+        width:100%;
+        font-size:1rem;
+        padding:12px;
+    }
+
+    .popup-box{
+        padding:25px 18px;
+    }
+
+    .popup-box h2{
+        font-size:1.6rem;
+    }
+
+}

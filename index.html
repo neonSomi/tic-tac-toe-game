@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Tic Tac Toe</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Winner Popup -->
+    <div class="popup hide" id="popup">
+
+        <div class="popup-box">
+
+            <h2 id="winner-msg">🏆 Winner</h2>
+
+            <button id="new-btn">New Game</button>
+
+        </div>
+
+    </div>
+
+    <!-- Main Container -->
+    <div class="container">
+
+        <h1>Tic Tac Toe</h1>
+
+        <!-- Turn -->
+        <div class="turn-box">
+            <p id="turn">Current Turn : O</p>
+        </div>
+
+        <!-- Score Board -->
+        <div class="score-board">
+
+            <div class="score">
+                <h3>⭕ O</h3>
+                <span id="o-score">0</span>
+            </div>
+
+            <div class="score">
+                <h3>🤝 Draw</h3>
+                <span id="draw-score">0</span>
+            </div>
+
+            <div class="score">
+                <h3>❌ X</h3>
+                <span id="x-score">0</span>
+            </div>
+
+        </div>
+
+        <!-- Game Board -->
+        <div class="game">
+
+            <button class="box"></button>
+            <button class="box"></button>
+            <button class="box"></button>
+
+            <button class="box"></button>
+            <button class="box"></button>
+            <button class="box"></button>
+
+            <button class="box"></button>
+            <button class="box"></button>
+            <button class="box"></button>
+
+        </div>
+
+        <!-- Buttons -->
+        <div class="btn-group">
+
+            <button id="reset-btn">
+                🔄 Reset Game
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="first.js"></script>
+
+</body>
+</html>
